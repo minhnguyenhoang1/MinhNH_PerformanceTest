@@ -1,0 +1,24 @@
+FirstName,LastName,Email,Password,CountryID,StateID,City,Address1,ZipCode,PhoneNumber
+regis003,test,regis003@gmail.com,Nop@1234,242,1896,Bac Ninh,128 Tran Hung Dao,436738,(66) 677-5445
+regis004,test,regis004@gmail.com,Nop@1234,242,1923,Binh Duong,128 Binh Duong,436738,(66) 677-5445
+regis005,test,regis005@gmail.com,Nop@1234,242,1893,Bac Giang,742 Le Loi,368939,(66) 677-5445
+regis006,test,regis006@gmail.com,Nop@1234,1,1910,Qu?ng Ngãi,335 Le Loi,368939,(66) 677-5445
+regis007,test,regis007@gmail.com,Nop@1234,2,1910,Bình ??nh,137 Hung Vuong,123678,(66) 677-5445
+regis008,test,regis008@gmail.com,Nop@1234,3,1910,Phú Yên,128 Tran Hung Dao,436738,(66) 677-5445
+regis009,test,regis009@gmail.com,Nop@1234,4,1910,Khánh Hòa,128 Binh Duong,436738,(66) 677-5445
+regis010,test,regis010@gmail.com,Nop@1234,5,1910,Ninh Thu?n,742 Le Loi,368939,(66) 677-5445
+regis011,test,regis011@gmail.com,Nop@1234,6,1910,Bình Thu?n,335 Le Loi,368939,(66) 677-5445
+regis012,test,regis012@gmail.com,Nop@1234,7,1910,Kon Tum,137 Hung Vuong,123678,(66) 677-5445
+regis013,test,regis013@gmail.com,Nop@1234,8,1910,Gia Lai,128 Tran Hung Dao,436738,(66) 677-5445
+regis014,test,regis014@gmail.com,Nop@1234,9,1910,??k L?k,128 Binh Duong,436738,(66) 677-5445
+regis015,test,regis015@gmail.com,Nop@1234,10,1910,??k Nông,742 Le Loi,368939,(66) 677-5445
+regis016,test,regis016@gmail.com,Nop@1234,11,1910,Lâm ??ng,335 Le Loi,368939,(66) 677-5445
+regis017,test,regis017@gmail.com,Nop@1234,12,1910,Bình Ph??c,137 Hung Vuong,123678,(66) 677-5445
+regis018,test,regis018@gmail.com,Nop@1234,13,1910,Tây Ninh,128 Tran Hung Dao,436738,(66) 677-5445
+regis019,test,regis019@gmail.com,Nop@1234,14,1910,Bình D??ng,128 Binh Duong,436738,(66) 677-5445
+regis020,test,regis020@gmail.com,Nop@1234,15,1910,??ng Nai,742 Le Loi,368939,(66) 677-5445
+regis021,test,regis021@gmail.com,Nop@1234,16,1910,Bà R?a - V?ng Tàu,335 Le Loi,368939,(66) 677-5445
+regis022,test,regis022@gmail.com,Nop@1234,17,1910,Long An,137 Hung Vuong,123678,(66) 677-5445
+regis023,test,regis023@gmail.com,Nop@1234,18,1910,Ti?n Giang,128 Tran Hung Dao,436738,(66) 677-5445
+regis024,test,regis024@gmail.com,Nop@1234,19,1910,B?n Tre,128 Binh Duong,436738,(66) 677-5445
+regis025,test,regis025@gmail.com,Nop@1234,20,1910,Trà Vinh,742 Le Loi,368939,(66) 677-5445

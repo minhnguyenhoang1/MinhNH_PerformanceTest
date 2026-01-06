@@ -1,0 +1,7 @@
+FirstName,LastName,Email,Password,CountryID,StateID,City,Address1,ZipCode,PhoneNumber
+user2,test2,user2@gmail.com,Nop@1234,242,1875,Ha Noi,335 Le Loi,368939,(66) 677-5445
+user3,test3,user3@gmail.com,Nop@1234,242,1879,Can Tho,137 Hung Vuong,123678,(66) 677-5445
+user4,test4,user4@gmail.com,Nop@1234,242,1896,Bac Ninh,128 Tran Hung Dao,436738,(66) 677-5445
+user5,test5,user5@gmail.com,Nop@1234,242,1923,Binh Duong,128 Binh Duong,436738,(66) 677-5445
+user6,test6,user6@gmail.com,Nop@1234,242,1893,Bac Giang,742 Le Loi,368939,(66) 677-5445
+,,,,,,,,,
